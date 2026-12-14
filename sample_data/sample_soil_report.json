@@ -1,0 +1,11 @@
+{
+  "source_name": "Borehole BH-01 Preliminary Lab Sheet",
+  "soil_type": "Red Sandy Loam",
+  "clay_pct": 22.0,
+  "sand_pct": 54.0,
+  "silt_pct": 24.0,
+  "moisture_pct": 14.5,
+  "bearing_capacity_kpa": 185.0,
+  "water_table_depth_m": 6.2,
+  "notes": "Sample geotechnical summary for preliminary screening only."
+}
